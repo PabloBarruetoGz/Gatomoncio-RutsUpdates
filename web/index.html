@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <title>Parte 1 — Colector de RUTs</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<header class="container">
+    <h1>Colector de RUTs (Oracle)</h1>
+    <p class="subtitle">Parte 1 — Obtener listado de RUTs por query</p>
+</header>
+
+<main class="container card">
+    <form id="search-form" class="grid">
+        <div class="field">
+            <label for="q">Filtro (RUT / Nombre)</label>
+            <input id="q" name="q" type="text" placeholder="Ej: PEREZ o 12345678" />
+        </div>
+        <div class="field">
+            <label for="limit">Límite</label>
+            <input id="limit" name="limit" type="number" min="1" max="1000" value="50" />
+        </div>
+        <div class="actions">
+            <button type="submit">Buscar</button>
+        </div>
+    </form>
+
+    <section id="results" class="results">
+        <div class="meta">
+            <span id="count">0</span> resultado(s)
+            <button id="copyBtn" class="ghost" disabled>Copiar RUTs</button>
+            <a id="downloadBtn" class="ghost" download="ruts.txt" href="#" aria-disabled="true">Descargar</a>
+        </div>
+        <ul id="list" class="list"></ul>
+    </section>
+</main>
+
+<footer class="container muted">
+    <small>Listo para enlazar con Parte 2 y Parte 3.</small>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>
